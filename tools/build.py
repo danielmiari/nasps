@@ -650,6 +650,32 @@ SHOWCASE = [
     },
     {
         'num': '03',
+        'name': 'MAIT Drill - DTH1220',
+        'lead': 'Drilling rigs from the Italian manufacturer MAIT, building rigs since 1952. The '
+                'DTH1220 is made for large-diameter DTH piling and interlocked casing walls up to '
+                '1220 mm, and the MDT range covers micropiles, anchors, jet grouting, geothermal '
+                'wells and tunnelling.',
+        'desc': 'The DTH1220 has a 120 kNm rotary head, 800 kN extraction force and a mast that '
+                'inclines ±18.3° and moves 1 m sideways and 2 m vertically without changing the '
+                'drilling angle. The rotary head tilts to take rods and casings of up to 18 m.',
+        'img': 'assets/images/mait-dth1220-railway.jpg',
+        'photo': True,
+        'href': '/product-mait-dth1220',
+    },
+    {
+        'num': '04',
+        'name': 'MAIT Drill - MDT 230 B',
+        'lead': 'A 23-tonne multipurpose rig from MAIT’s MDT range, built for every drilling '
+                'technique including jet grouting. The rotary head gives 32 kNm, and the mast '
+                'reaches 30 m depth in a single stroke.',
+        'desc': 'The MDT 230 B drills micropiles, anchors and jet grouting columns with a 6.7 m '
+                'feed stroke, 10.5 m with a mast extension. Feed and pullback force are 100 kN, '
+                'and the clamps hold casings up to 610 mm.',
+        'img': 'assets/images/mait-mdt230b-cutout.png',
+        'href': '/product-mait-mdt230b',
+    },
+    {
+        'num': '05',
         'name': 'R Thread Self Drilling Anchor Bolt System',
         'lead': 'R thread self drilling anchor bolt system performs drilling, grouting &amp; '
                 'anchoring in one step. Easy to process and no risks of drill hole collapse. '
@@ -661,7 +687,7 @@ SHOWCASE = [
         'href': '/product-r-thread',
     },
     {
-        'num': '04',
+        'num': '06',
         'name': 'T thread self drilling hollow rock bolt',
         'lead': 'T thread self-drilling rock bolts, a wide range of diameter, and more powerful '
                 'support. Widely used in complicated, loose, narrow spaces and broken '
@@ -674,12 +700,12 @@ SHOWCASE = [
     },
     {
         # Punkten finns i listan på originalet men har inget eget läge.
-        'num': '05',
+        'num': '07',
         'name': 'Stainless Steel Self Drilling Anchor Bolt',
         'inert': True,
     },
     {
-        'num': '06',
+        'num': '08',
         'name': 'Hot-dip Galvanizing Rock Bolts System',
         'lead': 'R thread self drilling anchor bolt system performs drilling, grouting &amp; '
                 'anchoring in one step. Easy to process and no risks of drill hole collapse. '
@@ -692,7 +718,7 @@ SHOWCASE = [
         'href': '/product-hot-dip',
     },
     {
-        'num': '07',
+        'num': '09',
         'name': 'Duplex Coating Rock Bolt',
         'lead': 'Duplex coating rock bolt is a supporting method with better anti-corrosion '
                 'effect, which combines hot-dip galvanizing method with epoxy coating method '
@@ -1337,6 +1363,8 @@ DAI_PRA = {
             'stations with datalogger. NASPS supplies, commissions and services them in the '
             'Nordics.',
     'image': 'assets/images/daipra-plant-frame.jpg',
+    'image_size': (555, 740),
+    'alt': 'Dai Prà plant with turbo mixer, agitator and injection pump in a lifting frame with roof',
     'gallery': [
         ('assets/images/daipra-plant-80.jpg',
          'DE/OL 80 plant with 300 l turbo mixer and 500 l agitator on a lifting frame'),
@@ -1436,6 +1464,217 @@ DAI_PRA = {
     ],
 }
 
+# Innehållet kommer ur MAITs två presentationer: DTH1220 (för webben) och
+# MDT-seriens produktöversikt. Priserna i DTH1220-presentationen (avledarhuvud
+# och spindeladapter) är utelämnade, liksom MDT 230B HP som ännu inte finns.
+MAIT = {
+    'slug': 'product-mait-dth1220',
+    'name': 'MAIT Drill - DTH1220',
+    'tagline': 'DTH piling rigs up to 1220 mm and the MDT micropiling range',
+    'lead': 'Drilling rigs from the Italian manufacturer MAIT, building rigs since 1952. The '
+            'DTH1220 is made for large-diameter DTH piling and interlocked casing walls up to '
+            '1220 mm, and the MDT range covers micropiles, anchors, jet grouting, geothermal '
+            'wells and tunnelling.',
+    'image': 'assets/images/mait-dth1220-railway.jpg',
+    'image_size': (1050, 1400),
+    'alt': 'MAIT DTH1220 with the mast raised, drilling next to a railway line',
+    'gallery': [
+        ('assets/images/mait-dth1220-harbour.jpg',
+         'DTH1220 with a large-diameter casing in the clamping device on a harbour site'),
+        ('assets/images/mait-dth1220-casings.jpg',
+         'Drilling an interlocked casing wall with 813 mm casings'),
+        ('assets/images/mait-dth1220-railway.jpg',
+         'DTH1220 working alongside a railway line'),
+    ],
+    'body': [
+        'MAIT has built drilling rigs for construction since 1952. With the acquisition of MDT '
+        'the range grew by 16 models for micropiling, anchoring, forepoling and well drilling, '
+        'and MAIT has added a line of specialised rigs for DTH drilling from 273 to 1220 mm. '
+        'NASPS supplies MAIT rigs in the Nordics.',
+        'The DTH1220 is built for high-quality DTH piling at a high production rate. The mast '
+        'moves 1 m sideways and 2 m vertically without changing the drilling angle, so piles '
+        'are spotted quickly and accurately and casings can be cut at different heights. The '
+        'mast can be pressed against the ground in every position, and the clamping device '
+        'travels 1.2 m along the feed. For interlocked casing walls it holds and adjusts each '
+        'casing, so no templates are needed.',
+        'The rotary head tilts 93°, which lets rods and casings be added as full mast-length '
+        'elements of up to 18 m. Fewer joints means less welding and more time drilling, and '
+        'hexagonal joints can be locked in a horizontal position, which is safer.',
+        'The mast inclines ±18.3° forward and back. Inclined bridge and harbour piles can then '
+        'be drilled from the shore or from a lighter temporary trestle, often without a barge. '
+        'The ±4° side inclination is made by tilting the whole rig, which keeps the winch rope '
+        'in the right position on the drum and saves ropes.',
+        'The extraction force runs from the main winch through a pulley system on top of the '
+        'rotary head straight into the rotary shaft. The weight of the drill string and casing '
+        'never loads the rotary gear, which gives the housing, bearings and gears a long life. '
+        'A separate 14 t crowd winch adds feed force where it is needed, at the start of the '
+        'hole and with large-diameter reverse circulation systems.',
+        'Standard equipment includes a 4" air line with stepless flow control and a manifold '
+        'for up to five compressors, a water pump, automatic greasing, wireless remote control '
+        'of every function including tramming, four cameras, GPS and pile data recording, and '
+        'remote service through CANLINK. The rig is folded into transport position in about an '
+        'hour without removing pulleys or ropes.',
+        'The MDT range runs from 5 to 85 tonnes, and nearly every model is radio controlled. '
+        'Tell us the application, hole diameter, depth and site conditions, and we suggest the '
+        'right rig.',
+    ],
+    'tables': [
+        ('DTH1220 – drilling',
+         ['Function', 'DTH1220'],
+         [['Casing diameter', 'Up to 1220 mm'],
+          ['Rotary head torque', '120 kNm, max 25 rpm'],
+          ['Rotary stroke', '20.5 m'],
+          ['Extraction force', '800 kN (4 × 200 kN)'],
+          ['Pulldown force', '120 kN'],
+          ['Main winch', '250 kN'],
+          ['Service winch', '140 kN'],
+          ['Mast inclination', '±18.3° forward and back, ±4° sideways'],
+          ['Mast X–Y travel', '1.0 m horizontal, 2.0 m vertical'],
+          ['Rotary head tilt', '93°'],
+          ['Air line', '4", for up to five compressors']]),
+        ('DTH1220 – base machine and transport',
+         ['Part', 'DTH1220'],
+         [['Engine', 'Caterpillar C9.3B ACERT, 280 kW (375 hp) at 2100 rpm'],
+          ['Hydraulics', '5 pumps, 800 l oil tank'],
+          ['Fuel tank', '430 l'],
+          ['Crawler', 'Length 5900 mm, 900 mm shoes, track width 3000–4500 mm'],
+          ['Counterweight', '14 t, removable'],
+          ['Transport dimensions', 'Length 20.0 m, height 3.7 m'],
+          ['Transport weight', 'About 79 t including counterweight']]),
+        ('MDT multipurpose and jet grouting rigs',
+         ['Model', 'Weight', 'Engine', 'Max torque', 'Feed stroke'],
+         [['MDT 40K', '4.8 t', '55 kW', '14 kNm', '3.1 m'],
+          ['MDT 40SK', '5.3 t + 3.6 t power pack', '115 kW', '14 kNm', '3.1 m'],
+          ['MDT 60B', '7.6 t', '115 kW', '14 kNm', '3.5 m'],
+          ['MP-M10', '11 t', '115 kW', '15 kNm', '3.65 m'],
+          ['MDT 140B', '14.7 t', '129 kW', '32 kNm', '4 m'],
+          ['MP-M16 DSP', '18–20 t', '129 kW', '32 kNm', '6 m'],
+          ['MP-M16', '19 t', '160 kW', '32 kNm', '7.1 m'],
+          ['MDT 230B', '23 t', '160 kW', '32 kNm', '10.5 m'],
+          ['MDT 230K', '24.5 t', '160 kW', '32 kNm', '10.5 m']]),
+        ('MDT vertical and geothermal rigs',
+         ['Model', 'Weight', 'Engine', 'Max torque', 'Feed stroke'],
+         [['MDT 80V', '11 t', '129 kW', '32 kNm', '3.4 m'],
+          ['MDT 80VI', '11 t', '129 kW', '32 kNm', '3.4 m'],
+          ['MDT 80VEG', '11.5 t', '129 kW', '32 kNm', '3 m'],
+          ['MDT 200BEG', '20.4 t', '160 kW', '32 kNm', '3.81 m'],
+          ['MDT 230V', '23 t', '209 kW', '32 kNm', '10.5 m'],
+          ['MDT 300V', '36 t', '209 kW', '60 kNm', '16 m']]),
+        ('MDT tunnelling rigs',
+         ['Model', 'Weight', 'Engine', 'Max torque', 'Feed stroke'],
+         [['MDT 140K', '32 t', '160 kW', '32 kNm', '13 m'],
+          ['MDT 640GM', '85 t', '160 kW diesel or 132 kW electric', '32 kNm', '18–24 m']]),
+    ],
+    'notes': [
+        'Figures are taken from MAIT’s own material and confirmed for each configuration. '
+        'The 40K and 40SK are built for low headroom and confined or indoor spaces, the 230K '
+        'has a central slew ring for sub-horizontal work in tunnels, the 80VEG and 200BEG are '
+        'double-head rigs for geothermal drilling, and the 80VI and MP-M16 DSP are operated by '
+        'hydraulic joystick instead of radio control.',
+        'Options for the DTH1220 include a diverter head that collects the cuttings, a rotary '
+        'spindle adapter made for your drill string connection, several clamping devices, and '
+        'a cold weather package.',
+    ],
+}
+
+# Innehållet kommer ur MAITs broschyr för MDT 230 B (V2, 04-2023). Bilderna är
+# CAD-renderingarna ur samma broschyr, lagda på vita 3:4-ytor.
+MAIT_230B = {
+    'slug': 'product-mait-mdt230b',
+    'name': 'MAIT Drill - MDT 230 B',
+    'tagline': 'Multipurpose rig for micropiles, anchors and jet grouting',
+    'lead': 'A 23-tonne multipurpose rig from MAIT’s MDT range, built for every drilling '
+            'technique including jet grouting. The rotary head gives 32 kNm, and the mast '
+            'reaches 30 m depth in a single stroke.',
+    'image': 'assets/images/mait-mdt230b-rig.jpg',
+    'image_size': (1050, 1400),
+    'alt': 'MAIT MDT 230 B multipurpose drilling rig with the mast raised',
+    'gallery': [
+        ('assets/images/mait-mdt230b-rig.jpg',
+         'MDT 230 B with the standard mast and working platform'),
+        ('assets/images/mait-mdt230b-loader.jpg',
+         'MDT 230 B with the CTAR hydraulic loader for casings and rods'),
+        ('assets/images/mait-mdt230b-jet-grouting.jpg',
+         'Jet grouting version with lattice mast extensions for 30 m single-pass depth'),
+        ('assets/images/mait-mdt230b-horizontal.jpg',
+         'MDT 230 B with the mast lowered for horizontal drilling'),
+    ],
+    'body': [
+        'The MDT 230 B is the multipurpose rig in MAIT’s MDT range: a hydraulic crawler rig '
+        'in the 23-tonne class for micropiles, anchors, DTH drilling, double-head drilling with '
+        'casing and jet grouting. Like the DTH1220 it comes from MAIT in Italy, and NASPS '
+        'supplies it in the Nordics.',
+        'The standard mast gives a 6.7 m feed stroke. A 3.8 m mast extension takes it to '
+        '10.5 m, and the jet grouting version with lattice extensions treats up to 30 m in a '
+        'single pass, and with a rod carousel it reaches 52 m. The mast travels 1 m along '
+        'its length, and feed and pullback force are both 100 kN.',
+        'The standard rotary head gives 32 kNm through six gears, up to 132 rpm, with a '
+        '114 mm free passage. It can be swapped for heads with a 140 mm passage, a 90 mm head, '
+        'or a 700 rpm high-speed head, and a double-head set-up drills rods and casing at the '
+        'same time.',
+        'The GM440M clamp set holds 114 to 420 mm, or 90 to 300 mm with long jaw holders, and '
+        'breaks joints with 93 kNm. Other clamp sets cover 48 to 610 mm, and a hydraulic '
+        'casing extractor pulls 140 kN.',
+        'Loaders save handling at the mast. The CTAR 6-7X3M takes 3 m casings from 133 to '
+        '203 mm together with their rods, and automatic loaders are available for three rods, '
+        'six 4.5 m rods, or 3 m rods with casing.',
+        'The base machine runs on a 160 kW Volvo Penta engine, Stage V as standard and Stage '
+        'IV final or Stage III where that is allowed. The crawler is 2.5 m wide with 600 mm '
+        'pads and climbs 18°. In working order the rig weighs 23 to 26 tonnes depending on '
+        'equipment.',
+        'Tell us the application, hole diameter, depth and site conditions, and we suggest '
+        'the right configuration.',
+    ],
+    'tables': [
+        ('MDT 230 B – drilling',
+         ['Function', 'MDT 230 B'],
+         [['Rotary head torque', '32 kNm, 6 gears, max 132 rpm'],
+          ['Rotary head passage', '114 mm, 4½" API stub shaft'],
+          ['Feed stroke', '6.7 m standard, 10.5 m with mast extension'],
+          ['Jet grouting depth', '30 m in one pass, 52 m with rod carousel'],
+          ['Feed force', '100 kN'],
+          ['Pullback force', '100 kN'],
+          ['Mast translation', '1.0 m'],
+          ['Clamp set GM440M', '114–420 mm, 325 kN clamping, 93 kNm breaking'],
+          ['Hydraulic winch', '20 kN, 30 m cable']]),
+        ('MDT 230 B – base machine and transport',
+         ['Part', 'MDT 230 B'],
+         [['Engine', 'Volvo Penta TAD 582 VE (Stage V), 160 kW (218 hp)'],
+          ['Hydraulic oil tank', '620 l'],
+          ['Fuel tank', '200 l'],
+          ['Crawler', 'Length 3530 mm, 600 mm pads, width 2500 mm'],
+          ['Travel speed', '1.5 km/h'],
+          ['Max slope', '18° (32%)'],
+          ['Transport length', '11.1 m'],
+          ['Weight', '23–26 t depending on equipment']]),
+        ('Rotary heads',
+         ['Rotary head', 'Max torque', 'Max speed', 'Passage'],
+         [['TR32000-114-4M (standard)', '32 kNm', '132 rpm', '114 mm'],
+          ['TR32000-114-3M', '23 kNm', '114 rpm', '114 mm'],
+          ['TR32000-114-2M', '15 kNm', '119 rpm', '114 mm'],
+          ['TR32000-140-4M', '32 kNm', '132 rpm', '140 mm'],
+          ['TR32000-140-3M', '22 kNm', '114 rpm', '140 mm'],
+          ['TR32000-140-2M', '15 kNm', '119 rpm', '140 mm'],
+          ['TR15000-90-2M', '15 kNm', '119 rpm', '90 mm'],
+          ['TR10000-1M high speed', '10 kNm', '700 rpm', '2"']]),
+        ('Clamp sets',
+         ['Clamp set', 'Range', 'Clamping force', 'Breaking torque'],
+         [['GM440M (standard)', '114–420 mm', '325 kN', '93 kNm'],
+          ['GM240M', '48–230 mm', '238 kN', '39 kNm'],
+          ['GM355M', '48–340 mm', '238 kN', '48 kNm'],
+          ['GM580', '90–558 mm', '125 kN', '67 kNm'],
+          ['GM650', '114–610 mm', '325 kN', '118 kNm']]),
+    ],
+    'notes': [
+        'Figures are taken from MAIT’s own material and are nominal values at 100% '
+        'efficiency. They are confirmed for each configuration.',
+        'Options include the JGK230B jet grouting kit with timer and 60–140 mm hydraulic '
+        'chuck, support feet, a sliding clamp trolley, water, foam and mud pumps, a line '
+        'oiler, a particulate filter, rubber crawler pads, data recording, a hydraulic crane, '
+        'extra rear counterweight and a cable control panel.',
+    ],
+}
+
 DOWNLOAD_IKON = ('<svg viewBox="0 0 16 16" fill="none" aria-hidden="true">'
                  '<path d="M8 3v7.5M8 10.5 5 7.5M8 10.5l3-3M3.5 12.5h9" stroke="currentColor" '
                  'stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
@@ -1472,18 +1711,18 @@ def downloads_html(filer):
             f'<ul class="downloads">{"".join(rader)}</ul>')
 
 
-def render_dai_pra(_blocks=None):
-    """Produktsida för Dai Pràs blandnings- och injekteringsanläggningar.
+def render_familj(p):
+    """Produktsida för en produktfamilj: Dai Prà och MAIT.
 
     Skiljer sig från de övriga produktsidorna på två sätt: flera tabeller i
-    stället för en enda specifikation, och en lista med dokument att ladda ner.
+    stället för en enda specifikation, och (valfritt) en lista med dokument att
+    ladda ner.
     """
-    p = DAI_PRA
-    alt = t('Dai Prà plant with turbo mixer, agitator and injection pump in a lifting frame with roof')
+    w, h = p['image_size']
     hero = (
         '      <div class="product__head">\n'
         '        <div class="product__figure product__figure--photo">\n'
-        f'          <img src="{asset(p["image"])}" width="555" height="740" alt="{esc(alt)}">\n'
+        f'          <img src="{asset(p["image"])}" width="{w}" height="{h}" alt="{esc(t(p["alt"]))}">\n'
         '        </div>\n'
         '        <div class="product__intro">\n'
         f'          {eyebrow(t(p["tagline"]))}\n'
@@ -1493,7 +1732,7 @@ def render_dai_pra(_blocks=None):
         '        </div>\n'
         '      </div>')
 
-    intro = ('<div class="prose">' + eyebrow('Introduction')
+    intro = ('<div class="prose">' + eyebrow(t('Introduction'))
              + ''.join(f'<p class="t-body">{t(x)}</p>' for x in p['body']) + '</div>')
 
     block = []
@@ -1521,13 +1760,25 @@ def render_dai_pra(_blocks=None):
         section_wrap('      ' + intro, extra='section--prose', flush=True),
         section_wrap('      ' + tabeller, extra='section--prose', flush=True),
     ]
-    if VISA_DOKUMENT:
+    if VISA_DOKUMENT and p.get('downloads'):
         delar.append(section_wrap('      ' + downloads_html(p['downloads']),
                                   extra='section--prose', flush=True))
     delar.append(section_wrap('      ' + carousel(p['gallery'], p['name'] + ' photos'),
                               flush=True))
     delar.append(cta_html(load('product-r-thread')))
     return '\n'.join(delar)
+
+
+def render_dai_pra(_blocks=None):
+    return render_familj(DAI_PRA)
+
+
+def render_mait(_blocks=None):
+    return render_familj(MAIT)
+
+
+def render_mait_230b(_blocks=None):
+    return render_familj(MAIT_230B)
 
 
 PRODUCTS = [
@@ -1548,6 +1799,24 @@ PRODUCTS = [
         'img': DAI_PRA['image'],
         'photo': True,
         'render': 'daipra',
+    },
+    {
+        'slug': MAIT['slug'],
+        'name': MAIT['name'],
+        'sizes': 'DTH up to 1220 mm · 120 kNm · MDT range',
+        'desc': MAIT['lead'],
+        'img': MAIT['image'],
+        'photo': True,
+        'render': 'mait',
+    },
+    {
+        'slug': MAIT_230B['slug'],
+        'name': MAIT_230B['name'],
+        'sizes': '32 kNm · 6.7–10.5 m stroke · 23 t',
+        'desc': MAIT_230B['lead'],
+        # Renderingen visas hel på plattan, som de andra renderade produkterna.
+        'img': 'assets/images/mait-mdt230b-cutout.png',
+        'render': 'mait230b',
     },
     {
         'slug': 'product-r-thread',
@@ -1625,7 +1894,7 @@ def render_products():
         cards.append(f'''<article class="product-card{wide}">
           {media if src else ''}
           <div class="product-card__body">
-            <p class="product-card__sizes t-eyebrow">{p['sizes']}</p>
+            <p class="product-card__sizes t-eyebrow">{t(p['sizes'])}</p>
             <h2 class="t-h5">{title}</h2>
             <p class="t-body">{t(p['desc'])}</p>
             {action}
@@ -1647,7 +1916,8 @@ def render_products():
 # --------------------------------------------------------------------------
 
 # Produkter som har en egen renderare i stället för Framer-mallen.
-EGNA_RENDERARE = {'htp': render_htp_roller, 'daipra': render_dai_pra}
+EGNA_RENDERARE = {'htp': render_htp_roller, 'daipra': render_dai_pra,
+                  'mait': render_mait, 'mait230b': render_mait_230b}
 
 PAGES = [
     # (källa i tools/extracted, utfil, aktiv nav-post, renderare)
@@ -1723,6 +1993,24 @@ EXTRA_META = {
                        'volume and mix recipe. Supplied and serviced by NASPS.',
         'canonical': 'https://www.nasps.se/product-dai-pra-injection-plants',
         'og': 'assets/images/daipra-plant-frame.jpg',
+    },
+    'product-mait-dth1220': {
+        # Produktsida skriven direkt i tools/build.py, utan Framer-förlaga.
+        'title': 'MAIT Drill - DTH1220 | NASPS - Nordic Anchor & Steel Pile Supply AB',
+        'description': 'MAIT DTH1220 for DTH piling and interlocked casing walls up to 1220 mm, '
+                       'with 120 kNm rotary head and ±18.3° mast inclination, and the MDT range '
+                       'of micropiling, jet grouting, geothermal and tunnelling rigs.',
+        'canonical': 'https://www.nasps.se/product-mait-dth1220',
+        'og': 'assets/images/mait-dth1220-railway.jpg',
+    },
+    'product-mait-mdt230b': {
+        # Produktsida skriven direkt i tools/build.py, utan Framer-förlaga.
+        'title': 'MAIT Drill - MDT 230 B | NASPS - Nordic Anchor & Steel Pile Supply AB',
+        'description': 'MAIT MDT 230 B multipurpose drilling rig for micropiles, anchors and jet '
+                       'grouting, with 32 kNm rotary head, 100 kN feed force and up to 30 m '
+                       'depth in a single stroke.',
+        'canonical': 'https://www.nasps.se/product-mait-mdt230b',
+        'og': 'assets/images/mait-mdt230b-rig.jpg',
     },
 }
 

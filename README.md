@@ -40,9 +40,9 @@ sin engelska text därifrån.
 | `/project` | `project.html` |
 | `/project/salen`, `/project/rodaulven`, `/project/gronebacken` | `project/*.html` |
 | `/products` | `products.html` — produktöversikt med kort |
-| 6 produktsidor | `product-*.html` |
+| 8 produktsidor | `product-*.html` |
 
-Produktöversikten listar sju produkter: Duplex Coating Rock Bolt saknar egen sida
+Produktöversikten listar nio produkter: Duplex Coating Rock Bolt saknar egen sida
 och visas som ett kort utan Read more-länk (`'slug': None` i `PRODUCTS`). Shank
 Adapter är borttagen och `/product-shank_adapter` omdirigeras till `/products`.
 | `/blog` + 5 inlägg | `blog.html`, `blog/*.html` |
@@ -141,6 +141,17 @@ skillnad från övriga produktsidor har flera tabeller i stället för en enda
 specifikation, och en lista med dokument att ladda ner. Vilken renderare en
 produkt får styrs av `EGNA_RENDERARE`; utan nyckeln `render` används
 Framer-mallen.
+
+MAIT-sidan (`MAIT`) är byggd på samma sätt och delar renderaren
+`render_familj()` med Dai Prà: DTH1220 med två tabeller och MDT-serien i tre
+tabeller efter användning. Innehållet kommer ur MAITs presentationer för DTH1220
+och MDT-serien. Priserna i DTH1220-presentationen är utelämnade, liksom MDT 230B
+HP, som ännu inte är lanserad. Bilderna är beskurna till 3:4 ur fotona av
+DTH1220 vid järnvägen, i hamnen och vid en sammanlåst rörvägg.
+
+MDT 230 B (`MAIT_230B`) har en egen sida med samma renderare. Innehållet kommer
+ur MAITs broschyr för MDT 230 B (V2, 04-2023), och bilderna är broschyrens
+CAD-renderingar, lagda på vita 3:4-ytor.
 
 Dokumentlistan på Dai Prà-sidan är **avstängd** med `VISA_DOKUMENT = False`, i
 väntan på besked om dokumenten ska ligga publikt. Filerna ligger kvar i
